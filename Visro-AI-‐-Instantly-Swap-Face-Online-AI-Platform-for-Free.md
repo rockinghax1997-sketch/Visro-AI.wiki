@@ -19,4 +19,3 @@ Core Features:
 Welcome to use!🎉
 
 ![](https://pic1.imgdb.cn/item/68fb99123203f7be0099934a.png)
-<img width="2174" height="1223" alt="image (1)" src="https://github.com/user-attachments/assets/5340b32a-987c-4610-b1b8-bcb88e83ece9" />
